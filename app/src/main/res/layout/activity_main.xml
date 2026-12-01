@@ -36,6 +36,7 @@
         app:layout_constraintVertical_bias="0.475" />
 
     <EditText
+        android:text="@={equation.b}"
         android:id="@+id/edit2"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -50,6 +51,7 @@
         app:layout_constraintVertical_bias="0.577" />
 
     <EditText
+        android:text="@={equation.c}"
         android:id="@+id/edit3"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

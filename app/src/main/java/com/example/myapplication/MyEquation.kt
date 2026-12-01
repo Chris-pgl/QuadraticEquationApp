@@ -2,7 +2,6 @@ package com.example.myapplication
 
 import androidx.databinding.BaseObservable
 import androidx.databinding.Bindable
-import com.example.myapplication.databinding.ActivityMainBinding
 import kotlin.math.sqrt
 
 class MyEquation: BaseObservable() {
@@ -20,7 +19,7 @@ class MyEquation: BaseObservable() {
         set(value){
             if(field != value){
                 field = value
-                notifyPropertyChanged(BR.a)
+                notifyChange()
             }
         }
 
@@ -29,7 +28,7 @@ class MyEquation: BaseObservable() {
         set(value){
             if(field != value){
                 field = value
-                notifyPropertyChanged(BR.b)
+                notifyChange()
             }
         }
 
@@ -39,7 +38,7 @@ class MyEquation: BaseObservable() {
         set(value){
             if(field != value){
                 field = value
-                notifyPropertyChanged(BR.c)
+                notifyChange()
             }
         }
 
